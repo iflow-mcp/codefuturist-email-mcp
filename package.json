@@ -1,11 +1,11 @@
 {
-  "name": "@codefuturist/email-mcp",
+  "name": "@iflow-mcp/codefuturist-email-mcp",
   "version": "0.2.1",
   "mcpName": "io.github.codefuturist/email-mcp",
   "description": "Email MCP server with IMAP + SMTP support",
   "type": "module",
   "bin": {
-    "email-mcp": "./dist/main.js"
+    "iflow-mcp-codefuturist-email-mcp": "./dist/main.js"
   },
   "main": "./dist/main.js",
   "types": "./dist/main.d.ts",
